@@ -326,7 +326,7 @@ var iv = setInterval(function(){
   ---------------------------------------------------------------
   COMO LIGAR A MEDIÇÃO (só falta isto):
   1. Criar a propriedade GA4 (passo a passo em analytics-snippet.html).
-  2. Trocar G-XXXXXXXXXX abaixo pelo Measurement ID real (ex.: G-ABC123DEF4)
+  2. Trocar G-M2LJ7W2YZX abaixo pelo Measurement ID real (ex.: G-ABC123DEF4)
      em TODAS as páginas (vendas, ebook, links, MVP, biblioteca, acervo).
   3. Publicar. Sem o ID real, NADA é medido; sem aceitar os cookies,
      NADA dispara — banner e eventos já estão prontos e só aguardam o ID.
@@ -355,12 +355,12 @@ var iv = setInterval(function(){
 (function () {
   'use strict';
   /* PREENCHER COM O G-... DA PROPRIEDADE GA4 — sem o ID real, nada é medido. */
-  var BRITTECH_GA_ID = 'G-XXXXXXXXXX';
+  var BRITTECH_GA_ID = 'G-M2LJ7W2YZX';
   var CONSENT_KEY = 'brittech-consent-v1';
   var SALES_URL = 'https://thiagollipe-web.github.io/brittech-educacao/';
 
   function hasRealId() {
-    return BRITTECH_GA_ID !== 'G-XXXXXXXXXX' && /^G-[A-Z0-9]{4,}$/.test(BRITTECH_GA_ID);
+    return BRITTECH_GA_ID !== 'G-M2LJ7W2YZX' && /^G-[A-Z0-9]{4,}$/.test(BRITTECH_GA_ID);
   }
   function storedDecision() {
     try { return window.localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
